@@ -40,7 +40,7 @@
             // btnRegistrar
             // 
             btnRegistrar.BackColor = Color.FromArgb(128, 128, 255);
-            btnRegistrar.Location = new Point(202, 218);
+            btnRegistrar.Location = new Point(198, 218);
             btnRegistrar.Name = "btnRegistrar";
             btnRegistrar.Size = new Size(215, 56);
             btnRegistrar.TabIndex = 0;
